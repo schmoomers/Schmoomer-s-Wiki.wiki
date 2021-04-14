@@ -1,3 +1,3 @@
-Welcome to the Schmoomer's Wiki wiki!
+Welcome to Schmoomer's Wiki!
 
 Navigate the Wiki by using the pages links on the right.
