@@ -63,3 +63,9 @@ VMU Explorer is a Windows-based utility by Speud for managing VMUs. A complete G
 See the FAQ on how to use the tool to add your own saves or saves found on the internet to your games in Redream.
 
 [VMU Explorer FAQ Link](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/08-FAQ#q-how-can-i-import-a-save-file-into-the-dreamcast-redream-emulator)
+
+## [PiShrink](https://github.com/Drewsif/PiShrink)
+
+From Link above: "PiShrink is a bash script that automatically shrink a pi image that will then resize to the max size of the SD card on boot. This will make putting the image back onto the SD card faster and the shrunk images will compress better. In addition the shrunk image can be compressed with gzip and xz to create an even smaller image. Parallel compression of the image using multiple cores is supported."
+
+See the [PiShri](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/02-PiShrink) Wiki page on how to use this. The first section of the wiki gives a method of using WSL (Windows Subsystem Linux) to emulate Linux on a Windows machine. This allows you to use the PiShrink script on a Windows system.
