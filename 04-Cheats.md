@@ -14,7 +14,9 @@ NOTE 2: Some games require a restart of the game to have the cheats applied, you
 
 MAME based games do not usually have cheats. However, if you hit TAB on a keyboard connected you can access the menu and find DIP switches that will adjust how the game functions like granting more lives, among other cheat like parameters.
 
-## 3.	Redream for Dreamcast games is like Retroarch but done through a different UI. You still use the hotkey to access the redream menu but look for the 'Manage Cheats' Option. Documentation on this seems to be lacking, but find out more information in their post below:
+## 3.	Redream for Dreamcast
+
+Redream a stand-alone emulator and does not use the RetroArch UI. You still use the hotkey to access the redream menu but look for the 'Manage Cheats' Option. Documentation on this seems to be lacking, but find out more information in their post below:
 
 [Redream Progress Report – Feb. 2020](https://redream.io/posts/progress-report-february-2020)
 
