@@ -12,7 +12,9 @@ To accomplish this, you must have WSL2 (Windows Subsystem Linux) installed on yo
 
 You will also need a .img file. This can be created by following the steps in the video mentioned in the [Imaging](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/01-Imaging) section titled "How to make a backup of an SD Card".
 
-Steps are detailed below for both installing WSL2 and using PiShrink. However there are some detailed guides posted below on this made by the YouTube Creator "Vicious Computers" if you prefer a video guide to a step-by-step guide.
+Steps are detailed below for both installing [WSL2](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/02-PiShrink#wsl2) and using [PiShrink](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/02-PiShrink#pishrink). However there are some detailed guides posted below on this made by the YouTube Creator "Vicious Computers" if you prefer a video guide to a step-by-step guide.
+
+If you are already running Linux you do not need to follow the steps on WSL.
 
 WSL2:
 
