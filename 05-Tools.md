@@ -55,3 +55,11 @@ See a video on how to use the tool (starts 333 seconds into the video) [here](ht
 ## [oDownloader](https://odownloader.com/en2/)
 
 A YouTube downloader that has options to cut sections out of the video for download. Helpful for those hard to find snaps.
+
+## [Sega VMU Explorer](https://segaretro.org/VMU_Explorer)
+
+VMU Explorer is a Windows-based utility by Speud for managing VMUs. A complete GUI displays every piece of information needed for managing VMI+VMS files: name, icon, eyecatch, blocks, last formatting date and FAT visualization.
+
+See the FAQ on how to use the tool to add your own saves or saves found on the internet to your games in Redream.
+
+[VMU Explorer FAQ Link](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/08-FAQ#q-how-can-i-import-a-save-file-into-the-dreamcast-redream-emulator)
