@@ -117,7 +117,7 @@ You will download a file in step 4 of that article and install it.
 ![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl15.png)
 
 NOTE 1: Your list of updates may differ than the above screenshot
-NOTE 2: You can and should run commands in step &#39;p&#39; and &#39;r&#39; again if it has been a while since you have used your Ubuntu Linux Subsystem to keep it up to date.
+NOTE 2: You can and should run commands in step &#39;16&#39; and &#39;18&#39; again if it has been a while since you have used your Ubuntu Linux Subsystem to keep it up to date.
 
 ## **PiShrink**
 
