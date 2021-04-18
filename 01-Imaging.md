@@ -1,6 +1,8 @@
 # **1. Imaging**
 
-follow Raspberry Pi guidance on how to install images. Software can be found here (Windows, Mac, and Ubuntu):
+NOTE: Issues have been reported by people using Etcher, Win32DiskImager, and a few others. It is recommended to use Raspbery Pi Imager. No issues have been traced back to using Pi Imager software at this point. See details below on how to use it.
+
+Follow Raspberry Pi guidance on how to install images. Software can be found here (Windows, Mac, and Ubuntu):
 
 [Raspberry Pi Software](https://www.raspberrypi.org/software/)
 
