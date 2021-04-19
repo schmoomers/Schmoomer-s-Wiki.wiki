@@ -299,6 +299,24 @@ Follow the below steps to import the save file.
 
 Link: https://segaretro.org/VMU_Explorer
 
+## **Q: How do I find what game is being played in the screensaver?**
+
+EmulationStation plays a screensaver after a certain period of time, or by pressing the "Select" button. If you want to know which game it is and from which system you can turn on the title display. 
+
+This is how:
+
+- Open the main menu of Emulationstation
+- Select UI SETTINGS
+- Select SCREENSAVER SETTINGS
+- Select VIDEO SCREENSAVER SETTINGS
+- Select SHOW GAME INFO ON SCREENSAVER
+- Make your choice ALWAYS/START&END
+- Exit menu of Emulationstation
+
+When you enable the screensaver it will display title and system.
+
+P.S. When you see a game you like press START during the video and it will run the game.
+
 ## **Q: What is a Hard link vs. a Symbolic link?**
 
 1. [What is the difference between a hard link and a symbolic link?](https://blog.usejournal.com/what-is-the-difference-between-a-hard-link-and-a-symbolic-link-8c0493041b62)
