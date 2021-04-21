@@ -71,6 +71,8 @@ https://smile.amazon.com/dp/B08JV3HZ9S
 
 If you have neither of these options, you can check to see if the PC or laptop you are using has a spare M.2 2280 Key M or Key M+B slot and install it in your PC to access it for writing the image.
 
+NOTE: When plugging in the SSD, if it is a new un-formated drive, it will not be recognized in windows explorer. This is fine and it will be recognized by the Raspberry Pi Imager.
+
 ## Write Image to M.2 SSD
 
 Software:
@@ -99,6 +101,8 @@ Look for the line starting with:
 
 `BOOT_ORDER`
 
+NOTE: If the line doesn't exist you will be adding it in the below steps.
+
 Refer to this documentation on the boot order setting:
 
 https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711_bootloader_config.md
@@ -112,6 +116,8 @@ Run the following command:
 Edit the BOOT_ORDER value to match:
 
 `BOOT_ORDER=0xf14`
+
+NOTE: Add the line to the last line of the file if it does not exist.
 
 Save the file (Ctrl+x -> Y -> Enter)
 
