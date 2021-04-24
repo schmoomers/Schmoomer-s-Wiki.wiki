@@ -20,3 +20,5 @@ Edit the file and add the following to the bottom of the file and save it:
     input_volume_down_btn = "h0down"
 
 Restart your RetroPie.
+
+After setting this configuration, <hotkey>+Up/Down on your D-pad becomes volume control for all libretro emulators.
