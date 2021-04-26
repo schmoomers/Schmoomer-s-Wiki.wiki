@@ -12,9 +12,15 @@ Steps to install utilities (at the time of this writting):
 
 NOTE: Always make sure you are following the steps provided as the case vendor may have changed these steps or different steps may apply if you have a different model.
 
+NOTE: This has to be installed on each image you wish to use the utilities on. For example, you cannot install this on an SD card with Raspbian OS and expect it to work on a separate image you install to another SD card or SSD. You will need to run the commands again on the new SD card or SSD to get the functionality.
+
 For more information you can visit:
 
 https://www.argon40.com/learn/
+
+Wagner's Tech Talk provides a very good overview of the Argon One case and utilities for additional configuration including fan curves and over clocking.
+
+http://wagnerstechtalk.com/argonone/
 
 ## M.2 Add-on
 
@@ -27,11 +33,13 @@ NOTE 2: You must have an image on an SD card to update the EEPROM on your Raspbe
 
 ## Update Bootloader/EEPROM to support USB Boot
 
+It helps to have an SD card with Raspbian OS installed. This can be installed using Raspberry Pi Imager found in the [Imaging](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/01-Imaging) section. You can use an SD card with a different image on it, however it has been found that this works best using a separate SD card with Raspbian OS and is path these instructions follow.
+
 Reference:
 
 https://www.raspberrypi.org/documentation/hardware/raspberrypi/booteeprom.md
 
-Boot the raspbian OS
+Using a separate SD card with Raspbian OS installed, boot the raspbian OS.
 
 Connect to the internet via WiFi or Wired connection.
 
@@ -60,6 +68,8 @@ If update is available, apply update:
 ## Write desired image to the M.2 card
 
 This can be accomplished using a variety of methods. Both in how to connect the device to the PC you will be writing the image from, and the software. Options known to work are detailed below.
+
+NOTE: As mentioned above, it is helpful to have an SD card with Raspbian OS installed on it in the event you need to boot your pi to troubleshoot or access any configurations.
 
 ## How to connect the M.2 Drive to your PC
 
