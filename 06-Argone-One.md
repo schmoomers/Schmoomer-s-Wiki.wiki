@@ -65,40 +65,6 @@ If update is available, apply update:
 
 `sudo reboot`
 
-## Write desired image to the M.2 card
-
-This can be accomplished using a variety of methods. Both in how to connect the device to the PC you will be writing the image from, and the software. Options known to work are detailed below.
-
-NOTE: As mentioned above, it is helpful to have an SD card with Raspbian OS installed on it in the event you need to boot your pi to troubleshoot or access any configurations.
-
-## How to connect the M.2 Drive to your PC
-
-The method used for this was to connect the M.2 board of the Argon Expansion device to my PC using the USB slot on the expansion device and a USB Male to Male cable.
-
-This can also be accomplished using an M.2 SSD Enclosure. Like the one linked below:
-
-https://smile.amazon.com/dp/B08JV3HZ9S
-
-If you have neither of these options, you can check to see if the PC or laptop you are using has a spare M.2 2280 Key M or Key M+B slot and install it in your PC to access it for writing the image.
-
-NOTE: When plugging in the SSD, if it is a new un-formated drive, it will not be recognized in windows explorer. This is fine and it will be recognized by the Raspberry Pi Imager.
-
-## Write Image to M.2 SSD
-
-Software:
-
-Raspberry Pi Imager (see section [1 Imaging](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/01-Imaging) for further information)
-
-- When selecting a custom image, scroll down to the bottom and select "Use Custom".
-
-- Then browse to the file you wish to write.
-
-- Select the destination drive (In this test case, this was listed as "Argon Forty SCSI Disk Device")
-
-- Select Write
-
-Once the image has been written, connect the device to your Pie and boot.
-
 ## Set the Boot Order
 
 If you want to have both the SSD and an SD card connected to be able to have the option to boot from either image, you need to modify the boot order in the eeprom config.
@@ -135,9 +101,43 @@ Reboot with the following command:
 
 `sudo reboot now`
 
-NOTE 1: If you have not booted from the SSD for the first time already to let it run through a bit of setup, you may need to remove the SD Card and allow the SSD image to get through it's first boot. You can then shutdown the image after it has fully booted and add the SD card back into your Pi.
+NOTE 1: When booting from the SSD after finishing the rest of the steps in this guide, if you have not booted from the SSD for the first time already to let it run through a bit of setup, you may need to remove the SD Card and allow the SSD image to get through it's first boot. You can then shutdown the image after it has fully booted and add the SD card back into your Pi.
 
-NOTE 2: You should now be able to remove the USB connector for the SSD and boot from the SD card if you wish to boot from that instead.
+NOTE 2: Once you have the image written to your SSD card, you will now be able to remove the USB connector for the SSD and boot from the SD card if you wish to boot from that instead.
+
+## Write desired image to the M.2 card
+
+This can be accomplished using a variety of methods. Both in how to connect the device to the PC you will be writing the image from, and the software. Options known to work are detailed below.
+
+NOTE: As mentioned above, it is helpful to have an SD card with Raspbian OS installed on it in the event you need to boot your pi to troubleshoot or access any configurations.
+
+## How to connect the M.2 Drive to your PC
+
+The method used for this was to connect the M.2 board of the Argon Expansion device to my PC using the USB slot on the expansion device and a USB Male to Male cable.
+
+This can also be accomplished using an M.2 SSD Enclosure. Like the one linked below:
+
+https://smile.amazon.com/dp/B08JV3HZ9S
+
+If you have neither of these options, you can check to see if the PC or laptop you are using has a spare M.2 2280 Key M or Key M+B slot and install it in your PC to access it for writing the image.
+
+NOTE: When plugging in the SSD, if it is a new un-formated drive, it will not be recognized in windows explorer. This is fine and it will be recognized by the Raspberry Pi Imager.
+
+## Write Image to M.2 SSD
+
+Software:
+
+Raspberry Pi Imager (see section [1 Imaging](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/01-Imaging) for further information)
+
+- When selecting a custom image, scroll down to the bottom and select "Use Custom".
+
+- Then browse to the file you wish to write.
+
+- Select the destination drive (In this test case, this was listed as "Argon Forty SCSI Disk Device")
+
+- Select Write
+
+Once the image has been written, connect the device to your Pie and boot.
 
 ## Part Links
 
