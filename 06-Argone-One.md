@@ -2,7 +2,7 @@
 
 ## Argon One case Utilities
 
-The argon one case utilities do not come pre-installed with this image. you can install them by following the instructions in the manual provided with your Argon One case.
+If the Argon Utilities do not come pre-installed on an image you are using, you can install them by following the instructions in the manual provided with your Argon One case. These instructions and more information is included in the manual you should have received with your Argon case.
 
 Make sure you have SSH access to your raspberry pi.
 
