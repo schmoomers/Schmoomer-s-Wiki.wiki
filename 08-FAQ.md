@@ -1,5 +1,9 @@
 # **8. FAQ**
 
+## **Q: Should I update via HAL 9000?**
+
+If you are using Schmoomer's image, do NOT update via HAL 9000. This will break customizations made by Schmoomer and you will have to re-image. 
+
 ## **Q: My Pi is stuck at this screen. What do I do?**
 
 Use the other HDMI Port. That is the Marquee port.
