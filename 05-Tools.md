@@ -42,6 +42,10 @@ OSFMount allows you to mount local disk image files (bit-for-bit copies of an en
 
 Linux File Systems for Windows by Paragon Software is a unique tool which gives you full access to Linux volumes within Windows.
 
+## [PuTTY](https://www.putty.org/)
+
+A no frills SSH client that can be used to remotely access the command-line/terminal of your retropie system.
+
 ## [WinSCP](https://winscp.net/eng/download.php)
 
 WinSCP is a popular SFTP client and FTP client for Microsoft Windows! Copy file between a local computer and remote servers using FTP, FTPS, SCP, SFTP, WebDAV or S3 file transfer protocols.
