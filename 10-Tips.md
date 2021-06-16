@@ -103,3 +103,35 @@ From the main emulationstation menu select the following:
 
 5. Select ALSA
 
+## **Xbox Controller Drivers Install**
+
+NOTE: For some of the later steps it helps to have a keyboard plugged in.
+
+Select the following:
+
+1. HAL 9000
+
+2. RetroPie Setup
+
+3. Manage Packages
+
+4. Driver Manage Driver Packages
+
+5. Install the following:
+
+6. 846 xboxdrv
+
+NOTE: After selecting '846 xboxdrv' it will take a while before it goes to the next screen.
+
+7. S Install from source
+
+8. Yes
+
+After selecting 'Yes' it will run through some setup scripts and take a bit of time to finish. It will seem like it's looping but it is building the drivers from source. The screen may black out at the end of the install. If you have a keyboard plugged in press CTRL + C to break out of the installer. If you navigate back through the menus to 846 xboxdrv, you should see (Installed from source) next to it's name.
+
+If this does not work you can try the below driver options:
+
+847 xpadneo
+848 xpad
+
+NOTE: xpad should already be installed out of the box
