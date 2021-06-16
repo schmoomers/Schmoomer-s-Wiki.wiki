@@ -366,3 +366,9 @@ This should correct controls in Daphne for Dragonrise PCBs. It is not known if t
 
 Source:
 https://retropie.org.uk/forum/topic/21063/is-there-a-simple-way-to-make-dragonrise-controllers-work-with-daphne
+
+## **Q: What core should I use to play PCFX games?**
+
+While not intended for Schoomer's images, you can change the emulator core for PCFX systems to lr-beetle-pcfx in order to run your PCFX games.
+
+Follow the guide on [how to change default cores for systems](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/08-FAQ#q-how-do-i-change-the-default-emulator-and-other-settings-for-gamessystems)
