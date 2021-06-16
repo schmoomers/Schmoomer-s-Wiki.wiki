@@ -86,3 +86,20 @@ Pushing "select" inside a game will now get the main menu up, and you can exit f
 5. Go to SETTINGS > Controls > Control mapping
 
 6. Scroll down to "Pause", press "+" and choose the button to your liking that you want to use for exiting to the emulator. Check that the button you choose is not used for other things
+
+## **Force Audio out the 3.5mm Audio Jack**
+
+To force audio output through the 3.5mm audio jack, follow the bellow steps:
+
+From the main emulationstation menu select the following:
+
+1. Hal 9000
+
+2. raspi-config
+
+3. System Options
+
+4. Audio
+
+5. Select ALSA
+
