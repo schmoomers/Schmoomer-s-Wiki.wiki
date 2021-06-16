@@ -135,3 +135,9 @@ If this does not work you can try the below driver options:
 848 xpad
 
 NOTE: xpad should already be installed out of the box
+
+## **Overscan issues**
+
+Some TVs or monitors have issues where the image is cut off around the edges.
+
+This can be unique to each TV. Follow RetroPie documentation on [resolving Overscan issues](https://retropie.org.uk/docs/Overscan/)
