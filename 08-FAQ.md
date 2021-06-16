@@ -346,3 +346,23 @@ The difference between a directory symbolic link and a file symbolic link is sim
 It should also be noted that creating a symbolic link requires special privilege (by default, only available to elevated processes) whereas creating a junction only requires access to the file system.
 
 3. [The Complete Guide to Creating Symbolic Links (aka Symlinks) on Windows](https://www.howtogeek.com/howto/16226/complete-guide-to-symbolic-links-symlinks-on-windows-or-linux/)
+
+## **Daphne controls are inverted when using controllers recognized as Dragonrise PCBs**
+
+Steps to fix:
+
+Connect via SSH to your system and run the following commands to re-build and install daphne-emu from the source:
+
+`cd /home/pi/RetroPie-Setup/`
+`sudo ./retropie_packages.sh daphne clean`
+`git clone https://github.com/grant2258/daphne-emu.git tmp/build/daphne`
+`sudo ./retropie_packages.sh daphne depends`
+`sudo ./retropie_packages.sh daphne build`
+`sudo ./retropie_packages.sh daphne install`
+`sudo ./retropie_packages.sh daphne configure`
+`sudo ./retropie_packages.sh daphne clean`
+
+This should correct controls in Daphne for Dragonrise PCBs. It is not known if this will cause control issues for other devices besides Dragonrise PCBs, Or cause other issues outside of the Daphne system. But has been confirmed to resolve the issue for Dragonrise PCBs.
+
+Source:
+https://retropie.org.uk/forum/topic/21063/is-there-a-simple-way-to-make-dragonrise-controllers-work-with-daphne
