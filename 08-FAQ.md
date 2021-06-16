@@ -354,12 +354,19 @@ Steps to fix:
 Connect via SSH to your system and run the following commands to re-build and install daphne-emu from the source:
 
 `cd /home/pi/RetroPie-Setup/`
+
 `sudo ./retropie_packages.sh daphne clean`
+
 `git clone https://github.com/grant2258/daphne-emu.git tmp/build/daphne`
+
 `sudo ./retropie_packages.sh daphne depends`
+
 `sudo ./retropie_packages.sh daphne build`
+
 `sudo ./retropie_packages.sh daphne install`
+
 `sudo ./retropie_packages.sh daphne configure`
+
 `sudo ./retropie_packages.sh daphne clean`
 
 This should correct controls in Daphne for Dragonrise PCBs. It is not known if this will cause control issues for other devices besides Dragonrise PCBs, Or cause other issues outside of the Daphne system. But has been confirmed to resolve the issue for Dragonrise PCBs.
