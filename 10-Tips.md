@@ -23,7 +23,7 @@ Restart your RetroPie.
 
 After setting this configuration, <hotkey>+Up/Down on your D-pad becomes volume control for all libretro emulators.
 
-## ** How to manually map controller configurations in Redream:**
+## **How to manually map controller configurations in Redream:**
 
 1. Connect a keyboard
 
