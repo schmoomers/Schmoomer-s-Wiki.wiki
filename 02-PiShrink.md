@@ -8,7 +8,7 @@ Example use case:
 
 You are using a 512GB SD Card and want to create an image of file of the disk to either create a backup of an image or for the image to be able to be used on a different SD Card. The actual data usage on the source SD Card is much less than the 512GB SD Card, say 300GB for example. You would use the PiShrink process so that the file is not the full size of 512 GB, but instead only the data that is used up on the SD Card. If you did not use PiShrink, the file would be close to 512GB. If you did use PiShrink, the file would only be around 300GB.
 
-To accomplish this, you must have WSL2 (Windows Subsystem Linux) installed on your Windows 10 System.
+To accomplish this, on a Windows 10 System, you must have WSL2 (Windows Subsystem Linux) installed on your Windows 10 System.
 
 You will also need a .img file. This can be created by following the steps in the video mentioned in the [Imaging](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/01-Imaging) section titled "How to make a backup of an SD Card".
 
@@ -16,7 +16,7 @@ Steps are detailed below for both installing [WSL2](https://github.com/schmoomer
 
 If you are already running Linux you do not need to follow the steps on WSL.
 
-WSL2:
+WSL2 Video Guide:
 
 [https://www.youtube.com/watch?v=1bP3POWync8](https://www.youtube.com/watch?v=1bP3POWync8)
 
@@ -28,96 +28,15 @@ Example:
 
 `wsl --set-version Ubuntu 2`
 
-PiShrink:
+PiShrink Video Guide:
 
 [https://www.youtube.com/watch?v=77vOeofG0Kg](https://www.youtube.com/watch?v=77vOeofG0Kg)
 
 ## **WSL2**
 
-The below steps are to setup WSL2 and Linux Distribution. These are required to utilize PiShrink.
+Follow the steps on the [WSL2](https://github.com/schmoomers/Schmoomer-s-Wiki/wiki/12-WSL2) Wiki Article.
 
-1. Click the windows start button on your task bar -> Control Panel -> Select Control Panel from the results
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl01.png)
-
-2. In the search bar type "Feature" -> Select "Turn Windows features on or off"
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl02.png)
-
-3. Scroll down and check the box next to "Windows Subsystem for Linux" and click "OK"
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl03.png)
-
-4. After installing, click "Restart Now"
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl04.png)
-
-5. After the reboot, perform steps "1" and "2" above, and this time select "Virtual Machine Platform". Click "OK" and reboot after the installation is complete.
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl05.png)
-
-NOTE: this requires VTX to be supported by your CPU/Motherboard. Research your specific Motherboard BIOS settings to ensure this is supported and enabled. Each motherboard is different and may refer to the setting as something different that VTX.
-
-6. To set WSL2 to be the default subsystem that ubuntu starts with, Click the windows start button and type "PowerShell" then click on the Windows PowerShell icon
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl06.png)
-
-7. In the powershell window, type the following command:
-
-`wsl --set-default-version 2`
-
-NOTE: If you get an error that WSL 2 requires an update to its kernel, follow the steps here to update the WSL Kernel:
-[https://aka.ms/wsl2kernel](https://aka.ms/wsl2kernel)
-You will download a file in step 4 of that article and install it.
-
-8. Install Linux via the Microsoft Store by clicking on the windows start button and typing "Microsoft Store" and then clicking on the Microsoft Store icon
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl07.png)
-
-9. In the search box on the top right, type in &#39;Linux&#39; and press enter. In the video guide referenced above, they use Ubuntu 18.04 LTS. For this step-by-step guide we are using Ubuntu 20.04 LTS
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl08.png)
-
-10. After clicking on the OS version you have selected, click on "Get" from the OSs store page.
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl09.png)
-
-11. If asked to sign in, you can choose "No, Thanks". Or sign in with your Microsoft account. Either option works. For this guide we are choosing "No, thanks". This step may not appear if you are already signed in with a Microsoft account.
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl10.png)
-
-12. After it is installed, you can launch it from the Microsoft Store where it says "Launch" Or by clicking the windows start button and typing in Ubuntu and launching it there.
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl11.png)
-
-13. On first launch, it will say "Installing, this may take a few minutes…". Let it finish installing
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl12.png)
-
-14. When prompted to create a user name, enter in a UNIX user name. It can match your username for Windows, but does not need to.
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl13.png)
-
-15. Enter and verify the password you will set for the user. The password does not need to match your Windows password. For added security you can use a completely separate password for this account.
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl14.png)
-
-16. Run the following command to update the OS
-
-`sudo apt update`
-
-17. Enter in the password you set above, when prompted
-
-18. Run the following command to apply the updates:
-
-`sudo apt upgrade`
-
-19. If prompted for a password enter in your password. Then Pres "y", then enter to agree to install the updates.
-
-![](https://github.com/schmoomers/Schmoomer-s-Wiki/blob/main/wiki-img/wsl/wsl15.png)
-
-NOTE 1: Your list of updates may differ than the above screenshot
-NOTE 2: You can and should run commands in step &#39;16&#39; and &#39;18&#39; again if it has been a while since you have used your Ubuntu Linux Subsystem to keep it up to date.
+NOTE: If you are running a linux system already, you do not need to follow these steps. If you are using a Linux VM however, you will have difficulties in mounting and using a pi image. There are guides available on the internet for using VirtualBox, however they are outdated and require specific utilities and a specific version of VirtualBox that is no longer supported by Oracle. It is recommended to use a non-VM instance of Linux or WSL2 on Windows 10.
 
 ## **PiShrink**
 
