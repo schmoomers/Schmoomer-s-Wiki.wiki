@@ -32,7 +32,7 @@ The below controllers and accessories have been tested and confirmed working. Fu
 
 - Official PS4 DualShock 4
 
-- [Be1 Wireless Gaming Controller](https://smile.amazon.com/gp/product/B0894R96LR/) - Xbox Style **Schmoomer's Choice**
+- ~~[Be1 Wireless Gaming Controller](https://smile.amazon.com/gp/product/B0894R96LR/) - Xbox Style **Schmoomer's Choice**~~ Currently unavailable at the time of this update.
 
 - 8BitDo M30 bluetooth
 
