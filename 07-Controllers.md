@@ -34,6 +34,8 @@ The below controllers and accessories have been tested and confirmed working. Fu
 
 - ~~[Be1 Wireless Gaming Controller](https://smile.amazon.com/gp/product/B0894R96LR/) - Xbox Style **Schmoomer's Choice**~~ Currently unavailable at the time of this update.
 
+- UNTESTED: [GameSir T4 pro Wireless Game Controller](https://www.amazon.com/GameSir-Wireless-Controller-Customizable-Showstopping/dp/B07HG51ZYK) - Seems to be the successor to the above controller. No confirmed reports of it being used yet.
+
 - 8BitDo M30 bluetooth
 
 - Wii U Pro controller bluetooth (pick option 3, NoInputNoOutput)
