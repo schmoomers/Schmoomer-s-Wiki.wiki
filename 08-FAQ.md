@@ -273,6 +273,8 @@ Make a backup of your config.txt file:
 
 And transfer the file you downloaded to the `/boot/` directory
 
+Reboot your pi after making any of the above changes.
+
 ## **Q: Why won't my 4K TV will display video output?**
 
 This is common for certain types of 4K TVs and has been reported on the PI400. Perform the below steps to resolve the issue:
