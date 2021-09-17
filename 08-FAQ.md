@@ -241,6 +241,38 @@ After selected, you can exit out of the raspi-config menus. When prompted you wi
 
 This will resolve the issue in most emulators. The only one that may not follow this change is Redream. This can be changed by accessing the emulator's settings and changing the resolution after launching a game.
 
+If this does not work, you will need to access the pi via SSH and modify the the `/boot/config.txt` file.
+
+Use the following to edit the file:
+
+`sudo nano /boot/config.txt`
+
+or
+
+`sudo vi /boot/config.txt`
+
+find the following line and make sure it is uncommented (no '#' symbol at the beginning of the line)
+
+`hdmi_mode=<number>`
+
+change to:
+
+`hdmi_mode=16` for 1920x1080 resolution
+
+Or to:
+
+`hdmi_mode=3` for 720x480 resolution.
+
+You can also download and replace the the file by right-clicking on the following [link](https://raw.githubusercontent.com/schmoomers/Schmoomer-s-Wiki/main/wiki-files/sp-fixes/config.txt) and saving it.
+
+**NOTE**: This file is configured for the 1920x1080 resolution
+
+Make a backup of your config.txt file:
+
+`sudo mv /boot/config.txt /boot/config.txt.old`
+
+And transfer the file you downloaded to the `/boot/` directory
+
 ## **Q: Why won't my 4K TV will display video output?**
 
 This is common for certain types of 4K TVs and has been reported on the PI400. Perform the below steps to resolve the issue:
