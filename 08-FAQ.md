@@ -227,21 +227,7 @@ Source: https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=282948
 
 This is because the resolution is higher than the hardware can support when playing games.
 
-1. To change this, access the raspi-config menu from HAL.
-
-2. Select **Advanced Options**
-
-3. Select **Resolution**
-
-4. Find and select **CEA Mode 16 1920x1080 60Hz 16:9
-
-Note: An alternative option is to select **CEA Mode 3 720x480 60Hz 16:9
-
-After selected, you can exit out of the raspi-config menus. When prompted you will be asked to reboot. Choose **Yes**
-
-This will resolve the issue in most emulators. The only one that may not follow this change is Redream. This can be changed by accessing the emulator's settings and changing the resolution after launching a game.
-
-If this does not work, you will need to access the pi via SSH and modify the the `/boot/config.txt` file.
+You will need to access the pi via SSH and modify the the `/boot/config.txt` file.
 
 Use the following to edit the file:
 
@@ -257,23 +243,29 @@ find the following line and make sure it is uncommented (no '#' symbol at the be
 
 change to:
 
-`hdmi_mode=16` for 1920x1080 resolution
+`hdmi_mode=16` for 1920x1080 resolution - CEA Mode 16 1920x1080 60Hz 16:9
 
 Or to:
 
-`hdmi_mode=3` for 720x480 resolution.
+`hdmi_mode=3` CEA Mode 3 720x480 60Hz 16:9
 
-You can also download and replace the the file by right-clicking on the following [link](https://raw.githubusercontent.com/schmoomers/Schmoomer-s-Wiki/main/wiki-files/sp-fixes/config.txt) and saving it.
+You can also download and replace the the file by right-clicking on the following [link](https://raw.githubusercontent.com/schmoomers/Schmoomer-s-Wiki/main/wiki-files/sp-fixes/config.txt) and saving it. However, the below steps will walk you through downloading it to the pi directly.
 
 **NOTE**: This file is configured for the 1920x1080 resolution
 
 Make a backup of your config.txt file:
 
+`cd /boot/`
+
 `sudo mv /boot/config.txt /boot/config.txt.old`
 
-And transfer the file you downloaded to the `/boot/` directory
+`sudo wget https://raw.githubusercontent.com/schmoomers/Schmoomer-s-Wiki/main/wiki-files/sp-fixes/config.txt`
+
+You can use vi or nano like the steps mentioned above to change the `hdmi_mode` value to `3` for 720x480 resolution.
 
 Reboot your pi after making any of the above changes.
+
+This will resolve the issue in most emulators. The only one that may not follow this change is Redream. This can be changed by accessing the emulator's settings and changing the resolution after launching a game.
 
 ## **Q: Why won't my 4K TV will display video output?**
 
