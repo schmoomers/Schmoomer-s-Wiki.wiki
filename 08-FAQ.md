@@ -223,6 +223,24 @@ This has been tested using 8bitDo controllers and Xbox One controllers successfu
 
 Source: https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=282948
 
+## **Q: Why is my pi running slow when connected to a 4K TV?**
+
+This is because the resolution is higher than the hardware can support when playing games.
+
+1. To change this, access the raspi-config menu from HAL.
+
+2. Select **Advanced Options**
+
+3. Select **Resolution**
+
+4. Find and select **CEA Mode 16 1920x1080 60Hz 16:9
+
+Note: An alternative option is to select **CEA Mode 3 720x480 60Hz 16:9
+
+After selected, you can exit out of the raspi-config menus. When prompted you will be asked to reboot. Choose **Yes**
+
+This will resolve the issue in most emulators. The only one that may not follow this change is Redream. This can be changed by accessing the emulator's settings and changing the resolution after launching a game.
+
 ## **Q: Why won't my 4K TV will display video output?**
 
 This is common for certain types of 4K TVs and has been reported on the PI400. Perform the below steps to resolve the issue:
