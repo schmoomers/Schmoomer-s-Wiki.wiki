@@ -191,6 +191,8 @@ Enable changing of emulator core used and other settings per game or emulator:
 
 ## **Q: Why is my Raspberry Pi crashing when I try to pair my Bluetooth device?**
 
+NOTE: The current version of pi-bluetooth is version 0.1.18. So this issue may already be resolved if you run apt to update pi-bluetooth.
+
 There is an issue with the current version of pi-bluetooth (0.1.15). Using retropie script it will generally crash on choosing the security mode to pair with (can still input text but will need to reboot)
 
 Need to downgrade pi-bluetooth to 0.1.13 for it to work.
