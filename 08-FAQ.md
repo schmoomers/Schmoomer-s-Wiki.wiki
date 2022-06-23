@@ -36,6 +36,64 @@ Here is a YouTube video by howtwos101 on how to change your password on a Raspbe
 
 [How to Change Password on Raspberry Pi of any User (Raspbian)](https://youtu.be/XigOKUBzKoc?t=73)
 
+## **Q: Why isn't my audio working on HDMI?**
+
+1. Open HAL
+
+2. Open Raspi-Config
+
+3. Select System Settings
+
+4. Select Audio and set HDMI as default. Even if it is already defaulted to HDMI, choosing the setting and saving it should push the flag to the config properly to make the sound work.
+
+5. Reboot.
+
+If it is still not working
+
+At the main menu, press start and go to Sound Settings. Increase System Volume above 0, change Audio Card to "Default", and change Audio Device to "HDMI".
+
+Further Audio troubleshooting documentation can be found here:
+
+[RetroPie Docs - Sound Issues](https://retropie.org.uk/docs/Sound-Issues/)
+
+## **Q: How can I get audio working on my 3.5mm audio jack?**
+
+This should work out of the box. First, ensure your audio cable is securely plugged in.
+
+In some cases, some modifications may be required in the /boot/config.txt
+
+1. Edit the /boot/config.txt file mentioned above and add the following lines:
+
+`# This line should already be in the file, but if it's not then make sure to add it.`
+
+`dtparam=audio=on`
+
+`# Pretends no audio formats are supported by HDMI display, forcing all sound out the 3.5mm headphone jack.`
+
+`# May not be needed for all HDMI devices`
+
+`hdmi_ignore_edid_audio=1  `  
+
+2. Reboot the system.
+
+3. If sound is not working, at the main menu press start and select 'Sound Settings'
+
+4. Set Audio Card to 'Default'
+
+5. Set Audio Device to 'PCM'
+
+6. If sound is still not working Open HAL
+
+7. Open Raspi-Config
+
+8. Select System Settings
+
+9. Set Audio and set ASLA as default.
+
+Further Audio troubleshooting documentation can be found here:
+
+[RetroPie Docs - Sound Issues](https://retropie.org.uk/docs/Sound-Issues/)
+
 ## **Q: What are the hotkey combinations?**
 
 The hotkey combinations can be found at the bottom of this article:
@@ -323,7 +381,7 @@ This will disable the Marquee screen. By changing this to a max of 1, the Marque
 
 4. Once you are up and running, press start and go to Sound Settings. Increase System Volume above 0, change Audio Card to "Default", and change Audio Device to "HDMI".
 
-5. In HAL, Open Raspi-Config, select Audio and set HDMI as default. Even if it is already defaulted to HDMI, choosing the setting and saving it will push the flag to the config properly to make the sound work.
+5. In HAL, Open Raspi-Config, select System Settings, select Audio and set HDMI as default. Even if it is already defaulted to HDMI, choosing the setting and saving it will push the flag to the config properly to make the sound work.
 
 ## **Q: How can I import a save file into the Dreamcast Redream emulator?**
 
