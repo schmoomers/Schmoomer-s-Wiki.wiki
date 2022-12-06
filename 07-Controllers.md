@@ -34,7 +34,7 @@ The below controllers and accessories have been tested and confirmed working. Fu
 
 - ~~[Be1 Wireless Gaming Controller](https://smile.amazon.com/gp/product/B0894R96LR/) - Xbox Style **Schmoomer's Choice**~~ Currently unavailable at the time of this update.
 
-- [GameSir T4 pro Wireless Game Controller](https://www.amazon.com/GameSir-Wireless-Controller-Customizable-Showstopping/dp/B07HG51ZYK) - Seems to be the successor to the above controller. The best connection method with this controller is the Android Bluetooth pairing method (hold A button + Home). The USB dongle causes RetroPie to crash.
+- [GameSir T4 pro Wireless Game Controller](https://www.amazon.com/GameSir-Wireless-Controller-Customizable-Showstopping/dp/B07HG51ZYK) - Seems to be the successor to the above controller. The best connection method with this controller is the Apple/MFI Bluetooth pairing method (hold B button + Home). The USB dongle causes RetroPie to crash. The Android Bluetooth pairing mode (B + Home) seems to skip the left thumbstick button after pulling the right trigger during controller input configuration.
 
 - 8BitDo M30 bluetooth
 
